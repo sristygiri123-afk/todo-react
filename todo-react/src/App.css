@@ -1,0 +1,31 @@
+body{
+    background-color: rgb(220, 115, 115);
+    font-family: 'Times New Roman', Times, serif;
+     color: black;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: black;
+}
+
+ul{
+    width:300px;
+    margin:20px auto;
+}
+
+button{
+    background:green;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    border-radius:8px;
+}
+
+input{
+    width:300px;
+    padding:10px;
+}
