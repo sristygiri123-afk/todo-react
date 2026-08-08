@@ -10,6 +10,10 @@ function App(){
     setTasks([...tasks, task]);
     setTask("");
   }
+  function deleteTask(indexToDelete){
+    const updatedTasks = tasks.filter((_, index) => index !== indexToDelete);
+    setTasks(updatedTasks);
+  }
   return(
     <div>
     <h1>To-Do-List</h1>
@@ -25,10 +29,15 @@ function App(){
     <button onClick={addTask}>
           Add</button>
 
+   
     <ul>{
       tasks.map((item, index)=>(
-        <li key={index}>
+        <li key={index} style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
           {item}
+           <button
+             onClick={()=> deleteTask(index)}
+             style={{ padding: '4px 8px', fontSize: '0.8rem' }}
+           >Delete</button>
         </li>
       ))
         }
